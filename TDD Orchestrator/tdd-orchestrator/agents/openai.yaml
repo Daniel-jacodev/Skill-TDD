@@ -1,0 +1,4 @@
+interface:
+  display_name: "TDD Orchestrator"
+  short_description: "Organize a SPEC, aprove o plano e gere testes em Red"
+  default_prompt: "Use $tdd-orchestrator para revisar minha SPEC e o repositório, tirar dúvidas e salvar o plano dos MVPs. Aguarde minha aprovação antes do Red e deixe o Green e o Blue comigo."
